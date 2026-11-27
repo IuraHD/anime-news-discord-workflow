@@ -1,0 +1,4 @@
+.env
+secrets/
+anime-news.configured.json
+__pycache__/
